@@ -1,0 +1,33 @@
+#main{
+       display: flex;
+       align-items: center;
+       justify-content: center;
+
+}
+.sq{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    row-gap: 3px;
+    column-gap: 3px;
+   
+
+}
+.cells{
+    height: 100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+#btn{
+    height: 45px;
+    width: 80px;
+    color: darkgreen;
+    background-color: rgb(170, 255, 0);
+    border-radius: 10px;
+    box-shadow: -2px 2px 0px green
+}
